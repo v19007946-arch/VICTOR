@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e"/>
+      <stop offset="100%" style="stop-color:#16213e"/>
+    </linearGradient>
+    <linearGradient id="meterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4caf50"/>
+      <stop offset="40%" style="stop-color:#ffeb3b"/>
+      <stop offset="70%" style="stop-color:#ff9800"/>
+      <stop offset="100%" style="stop-color:#e94560"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1200" fill="url(#bgGrad)"/>
+
+  <!-- Title -->
+  <text x="400" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#e94560">⚡ STRESS ⚡</text>
+  <text x="400" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#a8b2d1">Zamonaviy hayotning eng katta muammolaridan biri</text>
+
+  <!-- Statistics -->
+  <!-- Card 1 -->
+  <rect x="50" y="140" width="210" height="120" rx="15" fill="rgba(255,255,255,0.05)" stroke="#e94560" stroke-opacity="0.4"/>
+  <text x="155" y="190" text-anchor="middle" font-family="Arial" font-size="36" font-weight="bold" fill="#e94560">77%</text>
+  <text x="155" y="220" text-anchor="middle" font-family="Arial" font-size="12" fill="#a8b2d1">Jismoniy belgilarni</text>
+  <text x="155" y="238" text-anchor="middle" font-family="Arial" font-size="12" fill="#a8b2d1">his qiladi</text>
+
+  <!-- Card 2 -->
+  <rect x="295" y="140" width="210" height="120" rx="15" fill="rgba(255,255,255,0.05)" stroke="#e94560" stroke-opacity="0.4"/>
+  <text x="400" y="190" text-anchor="middle" font-family="Arial" font-size="36" font-weight="bold" fill="#e94560">73%</text>
+  <text x="400" y="220" text-anchor="middle" font-family="Arial" font-size="12" fill="#a8b2d1">Ruhiy salomatlikka</text>
+  <text x="400" y="238" text-anchor="middle" font-family="Arial" font-size="12" fill="#a8b2d1">ta'sir qiladi</text>
+
+  <!-- Card 3 -->
+  <rect x="540" y="140" width="210" height="120" rx="15" fill="rgba(255,255,255,0.05)" stroke="#e94560" stroke-opacity="0.4"/>
+  <text x="645" y="190" text-anchor="middle" font-family="Arial" font-size="36" font-weight="bold" fill="#e94560">48%</text>
+  <text x="645" y="220" text-anchor="middle" font-family="Arial" font-size="12" fill="#a8b2d1">Uyqu muammolariga</text>
+  <text x="645" y="238" text-anchor="middle" font-family="Arial" font-size="12" fill="#a8b2d1">duch keladi</text>
+
+  <!-- Stress Meter -->
+  <text x="400" y="310" text-anchor="middle" font-family="Arial" font-size="20" fill="#fff">📊 Stress Darajasi</text>
+  <rect x="100" y="330" width="600" height="25" rx="12" fill="url(#meterGrad)"/>
+  <text x="100" y="375" font-family="Arial" font-size="12" fill="#a8b2d1">🟢 Past</text>
+  <text x="300" y="375" font-family="Arial" font-size="12" fill="#a8b2d1">🟡 O'rta</text>
+  <text x="500" y="375" font-family="Arial" font-size="12" fill="#a8b2d1">🟠 Yuqori</text>
+  <text x="640" y="375" font-family="Arial" font-size="12" fill="#a8b2d1">🔴 Xavfli</text>
+
+  <!-- Causes Section -->
+  <text x="400" y="430" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#fff">🔍 Stress Sabablari</text>
+  <rect x="395" y="440" width="60" height="3" fill="#e94560" rx="2"/>
+
+  <!-- Cause items -->
+  <rect x="50" y="460" width="340" height="45" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="50" y="460" width="4" height="45" fill="#e94560"/>
+  <text x="75" y="488" font-family="Arial" font-size="14" fill="#ccd6f6">💼  Ish yuklamasi va muddatlar</text>
+
+  <rect x="410" y="460" width="340" height="45" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="410" y="460" width="4" height="45" fill="#e94560"/>
+  <text x="435" y="488" font-family="Arial" font-size="14" fill="#ccd6f6">💰  Moliyaviy muammolar</text>
+
+  <rect x="50" y="515" width="340" height="45" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="50" y="515" width="4" height="45" fill="#e94560"/>
+  <text x="75" y="543" font-family="Arial" font-size="14" fill="#ccd6f6">👪  Oilaviy munosabatlar</text>
+
+  <rect x="410" y="515" width="340" height="45" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="410" y="515" width="4" height="45" fill="#e94560"/>
+  <text x="435" y="543" font-family="Arial" font-size="14" fill="#ccd6f6">🏥  Sog'liq tashvishlari</text>
+
+  <rect x="50" y="570" width="340" height="45" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="50" y="570" width="4" height="45" fill="#e94560"/>
+  <text x="75" y="598" font-family="Arial" font-size="14" fill="#ccd6f6">📱  Ijtimoiy tarmoqlar bosimi</text>
+
+  <rect x="410" y="570" width="340" height="45" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <rect x="410" y="570" width="4" height="45" fill="#e94560"/>
+  <text x="435" y="598" font-family="Arial" font-size="14" fill="#ccd6f6">⏰  Vaqt yetishmasligi</text>
+
+  <!-- Symptoms Section -->
+  <text x="400" y="670" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#fff">⚠️ Stress Belgilari</text>
+  <rect x="370" y="680" width="60" height="3" fill="#e94560" rx="2"/>
+
+  <!-- Symptom cards -->
+  <rect x="50" y="700" width="220" height="90" rx="12" fill="rgba(233,69,96,0.1)" stroke="#e94560" stroke-opacity="0.3"/>
+  <text x="160" y="730" text-anchor="middle" font-family="Arial" font-size="24">🤕</text>
+  <text x="160" y="755" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560">Bosh og'rig'i</text>
+  <text x="160" y="775" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8b2d1">Doimiy migrenlar</text>
+
+  <rect x="290" y="700" width="220" height="90" rx="12" fill="rgba(233,69,96,0.1)" stroke="#e94560" stroke-opacity="0.3"/>
+  <text x="400" y="730" text-anchor="middle" font-family="Arial" font-size="24">😴</text>
+  <text x="400" y="755" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560">Uyqu buzilishi</text>
+  <text x="400" y="775" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8b2d1">Uxlay olmaslik</text>
+
+  <rect x="530" y="700" width="220" height="90" rx="12" fill="rgba(233,69,96,0.1)" stroke="#e94560" stroke-opacity="0.3"/>
+  <text x="640" y="730" text-anchor="middle" font-family="Arial" font-size="24">😤</text>
+  <text x="640" y="755" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560">Asabiylashuv</text>
+  <text x="640" y="775" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8b2d1">Tez g'azablanish</text>
+
+  <rect x="50" y="800" width="220" height="90" rx="12" fill="rgba(233,69,96,0.1)" stroke="#e94560" stroke-opacity="0.3"/>
+  <text x="160" y="830" text-anchor="middle" font-family="Arial" font-size="24">💔</text>
+  <text x="160" y="855" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560">Yurak urishi</text>
+  <text x="160" y="875" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8b2d1">Tez yurak urishi</text>
+
+  <rect x="290" y="800" width="220" height="90" rx="12" fill="rgba(233,69,96,0.1)" stroke="#e94560" stroke-opacity="0.3"/>
+  <text x="400" y="830" text-anchor="middle" font-family="Arial" font-size="24">😩</text>
+  <text x="400" y="855" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560">Charchoq</text>
+  <text x="400" y="875" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8b2d1">Energiya yo'qligi</text>
+
+  <rect x="530" y="800" width="220" height="90" rx="12" fill="rgba(233,69,96,0.1)" stroke="#e94560" stroke-opacity="0.3"/>
+  <text x="640" y="830" text-anchor="middle" font-family="Arial" font-size="24">🧠</text>
+  <text x="640" y="855" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#e94560">Diqqat buzilishi</text>
+  <text x="640" y="875" text-anchor="middle" font-family="Arial" font-size="11" fill="#a8b2d1">Fikrlay olmaslik</text>
+
+  <!-- Solutions Section -->
+  <text x="400" y="940" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#fff">✅ Stressni Yengish Usullari</text>
+  <rect x="370" y="950" width="60" height="3" fill="#4caf50" rx="2"/>
+
+  <!-- Solution cards -->
+  <rect x="50" y="970" width="340" height="55" rx="12" fill="rgba(76,175,80,0.1)" stroke="#4caf50" stroke-opacity="0.3"/>
+  <circle cx="85" cy="997" r="16" fill="#4caf50"/>
+  <text x="85" y="1003" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">1</text>
+  <text x="115" y="992" font-family="Arial" font-size="13" font-weight="bold" fill="#4caf50">🧘 Meditatsiya</text>
+  <text x="115" y="1012" font-family="Arial" font-size="11" fill="#a8b2d1">Kuniga 10-15 daqiqa nafas mashqlari</text>
+
+  <rect x="410" y="970" width="340" height="55" rx="12" fill="rgba(76,175,80,0.1)" stroke="#4caf50" stroke-opacity="0.3"/>
+  <circle cx="445" cy="997" r="16" fill="#4caf50"/>
+  <text x="445" y="1003" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">2</text>
+  <text x="475" y="992" font-family="Arial" font-size="13" font-weight="bold" fill="#4caf50">🏃 Jismoniy mashqlar</text>
+  <text x="475" y="1012" font-family="Arial" font-size="11" fill="#a8b2d1">Haftada 3 marta sport</text>
+
+  <rect x="50" y="1035" width="340" height="55" rx="12" fill="rgba(76,175,80,0.1)" stroke="#4caf50" stroke-opacity="0.3"/>
+  <circle cx="85" cy="1062" r="16" fill="#4caf50"/>
+  <text x="85" y="1068" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">3</text>
+  <text x="115" y="1057" font-family="Arial" font-size="13" font-weight="bold" fill="#4caf50">💤 Sifatli uyqu</text>
+  <text x="115" y="1077" font-family="Arial" font-size="11" fill="#a8b2d1">Har kuni 7-8 soat uxlang</text>
+
+  <rect x="410" y="1035" width="340" height="55" rx="12" fill="rgba(76,175,80,0.1)" stroke="#4caf50" stroke-opacity="0.3"/>
+  <circle cx="445" cy="1062" r="16" fill="#4caf50"/>
+  <text x="445" y="1068" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">4</text>
+  <text x="475" y="1057" font-family="Arial" font-size="13" font-weight="bold" fill="#4caf50">👥 Muloqot</text>
+  <text x="475" y="1077" font-family="Arial" font-size="11" fill="#a8b2d1">Yaqinlar bilan gaplashing</text>
+
+  <rect x="50" y="1100" width="340" height="55" rx="12" fill="rgba(76,175,80,0.1)" stroke="#4caf50" stroke-opacity="0.3"/>
+  <circle cx="85" cy="1127" r="16" fill="#4caf50"/>
+  <text x="85" y="1133" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">5</text>
+  <text x="115" y="1122" font-family="Arial" font-size="13" font-weight="bold" fill="#4caf50">🎵 Musiqa va hobbi</text>
+  <text x="115" y="1142" font-family="Arial" font-size="11" fill="#a8b2d1">Sevimli mashg'ulotlarga vaqt ajrating</text>
+
+  <rect x="410" y="1100" width="340" height="55" rx="12" fill="rgba(76,175,80,0.1)" stroke="#4caf50" stroke-opacity="0.3"/>
+  <circle cx="445" cy="1127" r="16" fill="#4caf50"/>
+  <text x="445" y="1133" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#fff">6</text>
+  <text x="475" y="1122" font-family="Arial" font-size="13" font-weight="bold" fill="#4caf50">🥗 To'g'ri ovqatlanish</text>
+  <text x="475" y="1142" font-family="Arial" font-size="11" fill="#a8b2d1">Sog'lom va muvozanatli ovqat</text>
+
+  <!-- Footer -->
+  <text x="400" y="1185" text-anchor="middle" font-family="Arial" font-size="13" fill="#a8b2d1">💡 Stress — hayotning bir qismi, lekin uni boshqarish sizning qo'lingizda!</text>
+
+</svg>

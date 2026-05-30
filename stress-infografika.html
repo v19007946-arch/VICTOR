@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stress - Infografika</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: #fff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            color: #e94560;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(233, 69, 96, 0.5);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            color: #a8b2d1;
+        }
+
+        /* Stats Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(233, 69, 96, 0.3);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #e94560;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            color: #a8b2d1;
+            margin-top: 10px;
+        }
+
+        /* Causes Section */
+        .section-title {
+            font-size: 1.8em;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 30px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: #e94560;
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        /* Causes */
+        .causes {
+            margin-bottom: 50px;
+        }
+
+        .causes-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .cause-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #e94560;
+            padding: 20px;
+            border-radius: 0 10px 10px 0;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .cause-icon {
+            font-size: 2em;
+        }
+
+        .cause-text {
+            font-size: 1em;
+            color: #ccd6f6;
+        }
+
+        /* Symptoms */
+        .symptoms {
+            margin-bottom: 50px;
+        }
+
+        .symptoms-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .symptom-card {
+            background: rgba(233, 69, 96, 0.1);
+            border: 1px solid rgba(233, 69, 96, 0.2);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .symptom-icon {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .symptom-title {
+            font-size: 1em;
+            font-weight: bold;
+            color: #e94560;
+            margin-bottom: 5px;
+        }
+
+        .symptom-desc {
+            font-size: 0.85em;
+            color: #a8b2d1;
+        }
+
+        /* Solutions */
+        .solutions {
+            margin-bottom: 50px;
+        }
+
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .solution-card {
+            background: rgba(76, 175, 80, 0.1);
+            border: 1px solid rgba(76, 175, 80, 0.3);
+            border-radius: 15px;
+            padding: 25px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .solution-number {
+            background: #4caf50;
+            color: #fff;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .solution-content h4 {
+            color: #4caf50;
+            margin-bottom: 5px;
+        }
+
+        .solution-content p {
+            font-size: 0.9em;
+            color: #a8b2d1;
+        }
+
+        /* Progress bar */
+        .stress-meter {
+            margin-bottom: 50px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 30px;
+        }
+
+        .meter-title {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+            color: #ccd6f6;
+        }
+
+        .meter-bar {
+            height: 30px;
+            border-radius: 15px;
+            background: linear-gradient(to right, #4caf50 0%, #ffeb3b 40%, #ff9800 70%, #e94560 100%);
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .meter-labels {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.85em;
+            color: #a8b2d1;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #a8b2d1;
+            font-size: 0.9em;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .stats, .causes-grid, .symptoms-grid, .solutions-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>&#x26A1; STRESS</h1>
+            <p>Zamonaviy hayotning eng katta muammolaridan biri</p>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">77%</div>
+                <div class="stat-label">Odamlar stress ta'sirida jismoniy belgilarni his qiladi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">73%</div>
+                <div class="stat-label">Ruhiy salomatlikka ta'sir qiladi</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">48%</div>
+                <div class="stat-label">Uyqu muammolariga duch keladi</div>
+            </div>
+        </div>
+
+        <!-- Stress Meter -->
+        <div class="stress-meter">
+            <div class="meter-title">&#x1F4CA; Stress darajasi shkala</div>
+            <div class="meter-bar"></div>
+            <div class="meter-labels">
+                <span>&#x1F7E2; Past</span>
+                <span>&#x1F7E1; O'rtacha</span>
+                <span>&#x1F7E0; Yuqori</span>
+                <span>&#x1F534; Juda yuqori</span>
+            </div>
+        </div>
+
+        <!-- Causes -->
+        <div class="causes">
+            <div class="section-title">&#x1F50D; Stress sabablari</div>
+            <div class="causes-grid">
+                <div class="cause-item">
+                    <div class="cause-icon">&#x1F4BC;</div>
+                    <div class="cause-text">Ish yuklamasi va muddatlar</div>
+                </div>
+                <div class="cause-item">
+                    <div class="cause-icon">&#x1F4B0;</div>
+                    <div class="cause-text">Moliyaviy muammolar</div>
+                </div>
+                <div class="cause-item">
+                    <div class="cause-icon">&#x1F46A;</div>
+                    <div class="cause-text">Oilaviy munosabatlar</div>
+                </div>
+                <div class="cause-item">
+                    <div class="cause-icon">&#x1F3E5;</div>
+                    <div class="cause-text">Sog'liq bilan bog'liq tashvishlar</div>
+                </div>
+                <div class="cause-item">
+                    <div class="cause-icon">&#x1F4F1;</div>
+                    <div class="cause-text">Ijtimoiy tarmoqlar bosimi</div>
+                </div>
+                <div class="cause-item">
+                    <div class="cause-icon">&#x23F0;</div>
+                    <div class="cause-text">Vaqt yetishmasligi</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Symptoms -->
+        <div class="symptoms">
+            <div class="section-title">&#x26A0;&#xFE0F; Stress belgilari</div>
+            <div class="symptoms-grid">
+                <div class="symptom-card">
+                    <div class="symptom-icon">&#x1F915;</div>
+                    <div class="symptom-title">Bosh og'rig'i</div>
+                    <div class="symptom-desc">Doimiy bosh og'rig'i va migrenlar</div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">&#x1F634;</div>
+                    <div class="symptom-title">Uyqu buzilishi</div>
+                    <div class="symptom-desc">Uxlash qiyinligi yoki ortiqcha uxlash</div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">&#x1F620;</div>
+                    <div class="symptom-title">Asabiylashuv</div>
+                    <div class="symptom-desc">Tez g'azablanish va sabrsizlik</div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">&#x1F4AD;</div>
+                    <div class="symptom-title">Diqqat buzilishi</div>
+                    <div class="symptom-desc">E'tiborni jamlash qiyinlashadi</div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">&#x1F494;</div>
+                    <div class="symptom-title">Yurak urishi</div>
+                    <div class="symptom-desc">Tez yurak urishi va ko'krak og'rig'i</div>
+                </div>
+                <div class="symptom-card">
+                    <div class="symptom-icon">&#x1F614;</div>
+                    <div class="symptom-title">Charchoq</div>
+                    <div class="symptom-desc">Doimiy holsizlik va energiya yo'qligi</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Solutions -->
+        <div class="solutions">
+            <div class="section-title">&#x2705; Stressni yengish usullari</div>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="solution-number">1</div>
+                    <div class="solution-content">
+                        <h4>&#x1F9D8; Meditatsiya</h4>
+                        <p>Kuniga 10-15 daqiqa meditatsiya qiling. Nafas olish mashqlarini bajaring.</p>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">2</div>
+                    <div class="solution-content">
+                        <h4>&#x1F3C3; Jismoniy mashqlar</h4>
+                        <p>Haftada kamida 3 marta sport bilan shug'ullaning.</p>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">3</div>
+                    <div class="solution-content">
+                        <h4>&#x1F4A4; Sifatli uyqu</h4>
+                        <p>Har kuni 7-8 soat uxlang. Uyqu rejimiga rioya qiling.</p>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">4</div>
+                    <div class="solution-content">
+                        <h4>&#x1F465; Muloqot</h4>
+                        <p>Yaqinlaringiz bilan gaplashing. Yolg'iz qolmang.</p>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">5</div>
+                    <div class="solution-content">
+                        <h4>&#x1F3B5; Musiqa va hobbi</h4>
+                        <p>Sevimli mashg'ulotlaringizga vaqt ajrating.</p>
+                    </div>
+                </div>
+                <div class="solution-card">
+                    <div class="solution-number">6</div>
+                    <div class="solution-content">
+                        <h4>&#x1F957; To'g'ri ovqatlanish</h4>
+                        <p>Sog'lom va muvozanatli ovqatlanish tartibiga o'ting.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&#x1F4A1; Eslab qoling: Stress — bu hayotning bir qismi, lekin uni boshqarish sizning qo'lingizda!</p>
+        </div>
+    </div>
+</body>
+</html>
